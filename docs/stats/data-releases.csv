@@ -3387,3 +3387,15 @@ snapshot,tag,assets,downloads,kind
 2026-12-21,obf-tools,1,1,ci
 2026-12-21,painted-roads,1,1,downloaded
 2026-12-21,tts-runtime,1,114,ci
+2026-12-28,asr-models,6,6,downloaded
+2026-12-28,cronet-runtime,6,123,downloaded
+2026-12-28,flock-cameras,2,11,downloaded
+2026-12-28,fuel-gb,2,0,downloaded
+2026-12-28,fuel-ph,2,0,downloaded
+2026-12-28,grid-cells,1,1,downloaded
+2026-12-28,map-fonts,2,2,downloaded
+2026-12-28,ncap-ph,2,26,downloaded
+2026-12-28,obf-runtime,4,628,ci
+2026-12-28,obf-tools,1,1,ci
+2026-12-28,painted-roads,1,1,downloaded
+2026-12-28,tts-runtime,1,123,ci
